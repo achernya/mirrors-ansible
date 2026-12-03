@@ -4,6 +4,7 @@
 	email mirrors-root@mit.edu
 	default_sni mirrors.mit.edu
 	ocsp_stapling off
+	key_type p384
 }
 
 ################################################################################
